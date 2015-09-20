@@ -14,20 +14,23 @@
 * list all open source or commercial code libraries used
 * provide signing certificates, credentials and connection strings separately to the source code
 * ensure the files can be previewed locally and, where possible, without an internet connection
+* minimise duplication of code and assets by using library folders 
 
 ### You are _recommended to_
 * use Git or other distributed source control to track changes
 * not use JQuery or JQuery Animation unless essential as CSS Transitions and CSS Animations are preferred
 * use GSAP (TweenLite) for complex animations
 * use SVG for logos and other vector graphics where possible
+* use Gulp or Grunt to flatten the folder structure of output files into a single folder
 * use Gulp or Grunt to generate sprite sheets eg. spritesmith
 * use Gulp or Grunt to optimize pngs and jpgs eg. imagemin
 * use Gulp or Grunt to inline CSS, scripts and images with datauri into pages
 * use 4 spaces for indentation in source files
-* remove all unused code in preference to commenting out blocks
+* remove all unused code files and code lines in preference to commenting out code blocks
 * use system fonts where possible
 * use WOFF font format only as supported by target devices
 * use MP4 video format only as supported by target devices
+* not minimise javascript and css for banner projects
 
 # HTML5 Banners 
 
