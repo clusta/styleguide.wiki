@@ -1,0 +1,51 @@
+# Guidelines
+
+### You _must_
+* provide all source files
+* provide all batch files used to compile or package the distribution files
+
+### You _must not_
+* include a copyright, credit or personal names to source code
+* include tracking codes or calls to external servers that identify you without approval
+* use or convert fonts without a confirmed web license
+
+### You _should_
+* include a readme.txt file with short installation, compilation and distribution instructions
+* list all open source or commercial code libraries used
+* provide signing certificates, credentials and connection strings separately to the source code
+
+### You are _recommended to_
+* use Git or other distributed source control to track changes
+* not use JQuery or JQuery Animation unless essential as CSS Transitions and CSS Animations are preferred
+* use GSAP (TweenLite) for complex animations
+* use SVG for logos and other vector graphics where possible
+* use Gulp or Grunt to generate sprite sheets eg. spritesmith
+* use Gulp or Grunt to optimize pngs and jpgs eg. imagemin
+* use Gulp or Grunt to inline CSS, scripts and images with datauri into pages
+* use 4 spaces for indentation in source files
+* remove all unused code in preference to commenting out blocks
+* use system fonts where possible
+* use WOFF font format only as supported by target devices
+* use MP4 video format only as supported by target devices
+
+# HTML5 Banners 
+
+### LCD (Lowest Common Denominator) Specification
+
+* 40Kb initial load (index.html only)
+* 100Kb maximum for standard banners (200Kb for rich banners and 4Mb for video may be evaluated)
+* 40Kb backup image (backup.gif or backup.jpg)
+* maximum 15 seconds autoplay animation
+* no looping
+* exit named "Background Exit" triggered to landing page
+* 1px border (recommend #666666)
+* no javascript errors
+* no missing files with 404 warnings
+* ad starts on visibility only and after page load
+* only supported file types eg. html, jpg, png, mp4, woff
+* only external script resource is enabler.js or platform specific tracking script
+* ad size in html metadata matches format
+* call to action matches interaction
+* works in IE10+, latest Chrome, latest Firefox, Safari 6.0.2+, iOS 7.0+, Android 4.0+* 
+* no visual issues or pixelation
+* checked for spelling errors
