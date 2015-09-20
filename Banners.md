@@ -13,6 +13,7 @@
 * include a readme.txt file with short installation, compilation and distribution instructions
 * list all open source or commercial code libraries used
 * provide signing certificates, credentials and connection strings separately to the source code
+* ensure the files can be previewed locally and, where possible, without an internet connection
 
 ### You are _recommended to_
 * use Git or other distributed source control to track changes
