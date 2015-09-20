@@ -1,7 +1,7 @@
 # Guidelines
 
 ### You _must_
-* provide all materials white label
+* provide all work white label
 * provide all source files
 * provide all batch files used to compile or package the distribution files
 
