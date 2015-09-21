@@ -41,6 +41,7 @@
 * 100Kb maximum for standard banners (200Kb for rich banners and 4Mb for video may be evaluated)
 * 40Kb backup image (backup.gif or backup.jpg)
 * maximum 15 seconds autoplay animation
+* 24fps maximum
 * no looping
 * exit named "Background Exit" triggered to landing page
 * 1px border (recommend #666666)
