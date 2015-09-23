@@ -48,7 +48,7 @@
 * no javascript errors
 * no missing files with 404 warnings
 * ad starts on visibility only and after page load
-* only supported file types eg. html, jpg, png, mp4, woff
+* only supported file types eg. html, jpg, png, gif, woff, mp4
 * only external script resource is enabler.js or platform specific tracking script
 * ad size in html metadata matches format
 * call to action matches interaction
