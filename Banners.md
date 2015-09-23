@@ -52,7 +52,7 @@
 * only external script resource is enabler.js or platform specific tracking script
 * ad size in html metadata matches format
 * call to action matches interaction
-* works in IE10+, latest Chrome, latest Firefox, Safari 6.0.2+, iOS 7.0+, Android 4.0+* 
+* works in IE10+, latest Chrome, latest Firefox, Safari 6.0.2+, iOS 7.0+, Android 4.0+
 * no visual issues or pixelation
 * checked for spelling errors
 
