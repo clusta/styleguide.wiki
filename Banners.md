@@ -48,6 +48,7 @@
 * 24fps maximum
 * no looping
 * exit named "Background Exit" triggered to landing page
+* exit url is valid eg. returns 200 success, correctly encoded url with no spaces
 * 1px border (recommend #666666)
 * no javascript errors
 * no missing files with 404 warnings
