@@ -19,8 +19,9 @@
 
 ### You are _recommended to_
 * use Git or other distributed source control to track changes
-* not use JQuery or JQuery Animation unless essential as CSS Transitions and CSS Animations are preferred
+* not use JQuery or JQuery animate() unless essential as CSS Transitions and CSS Animations are preferred
 * use GSAP (TweenLite) for complex animations
+* use mobile variants of libraries eg. Zepto not jQuery 2.X, TweenLite not TweenMax
 * use SVG for logos and other vector graphics where possible
 * use Gulp or Grunt to flatten the folder structure of output files into a single folder
 * use Gulp or Grunt to generate sprite sheets eg. spritesmith
@@ -32,6 +33,8 @@
 * use WOFF font format only as supported by target devices
 * use MP4 video format only as supported by target devices
 * not minimise javascript and css for banner projects
+* make the full background the clickthrough eg. body tag or main container
+* only use vendor prefixes in CSS where necessary according to caniuse.com as browser requirements are generous
 
 # HTML5 Banners 
 
@@ -40,7 +43,7 @@
 * 40Kb initial load (index.html only)
 * 100Kb total load for standard banners (index.html plus media) **
 * 40Kb backup image (backup.gif or backup.jpg)
-* maximum 15 seconds autoplay animation
+* maximum 15 seconds autoplay animation or video
 * 24fps maximum
 * no looping
 * exit named "Background Exit" triggered to landing page
@@ -56,4 +59,4 @@
 * no visual issues or pixelation
 * checked for spelling errors
 
-** 200Kb for rich banners and 4Mb for video may be evaluated
+** 200Kb for rich banners and 4Mb for maximum 30 second user initiated video may be evaluated
