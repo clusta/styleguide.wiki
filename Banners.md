@@ -35,6 +35,7 @@
 * not minimise javascript and css for banner projects
 * make the full background the clickthrough eg. body tag or main container
 * only use vendor prefixes in CSS where necessary according to caniuse.com as browser requirements are generous
+* try to make banners just 3 - 4 files ie. index.html, sprite.png, photo.jpg, backup.jpg if scripts, styles and svgs are inlined into the html file
 
 # HTML5 Banners 
 
