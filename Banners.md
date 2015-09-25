@@ -52,10 +52,13 @@
 * 1px border (recommend #666666)
 * no javascript errors
 * no missing files with 404 warnings
+* no folders ie. flat file structure
 * ad starts on visibility only and after page load
+* only one html file with name index.html
+* html file is valid HTML5 with <!DOCTYPE html> declaration, html and body tags
 * only supported file types eg. html, jpg, png, gif, woff, mp4
-* only external script resource is enabler.js or platform specific tracking script
-* ad size in html metadata matches format
+* no external referenced files apart from enabler.js or platform specific tracking script
+* ad size in html metadata matches format eg. <meta name="ad.size" content="width=300,height=250">
 * call to action matches interaction
 * works in IE10+, latest Chrome, latest Firefox, Safari 6.0.2+, iOS 7.0+, Android 4.0+
 * no visual issues or pixelation
