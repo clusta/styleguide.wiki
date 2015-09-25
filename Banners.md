@@ -41,9 +41,9 @@
 
 ### LCD (Lowest Common Denominator) Specification
 
-* 40Kb initial load (index.html only)
-* 100Kb total load for standard banners (index.html plus media) **
-* 40Kb backup image (backup.gif or backup.jpg)
+* 40Kb initial load
+* 100Kb total load with optional 3Mb maximum video
+* 40Kb backup image (gif or jpg)
 * maximum 15 seconds autoplay animation or video
 * 24fps maximum
 * no looping
@@ -63,5 +63,3 @@
 * works in IE10+, latest Chrome, latest Firefox, Safari 6.0.2+, iOS 7.0+, Android 4.0+
 * no visual issues or pixelation
 * checked for spelling errors
-
-** 200Kb for rich banners and 4Mb for maximum 30 second user initiated video may be evaluated
