@@ -14,7 +14,7 @@
 * include a readme.txt file with short installation, compilation and distribution instructions
 * list all open source or commercial code libraries used
 * provide signing certificates, credentials and connection strings separately to the source code
-* ensure the files can be previewed locally and, where possible, without an internet connection
+* ensure the files can be previewed locally and without an internet connection
 * minimise duplication of code and assets by using library folders 
 
 ### You are _recommended to_
