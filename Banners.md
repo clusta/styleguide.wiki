@@ -43,7 +43,7 @@
 
 * 40Kb initial load
 * 100Kb total load for standard, 1.2Mb total load for rich
-* 40Kb backup image called backup.jpg
+* 40Kb static backup image called backup.jpg
 * maximum 15 seconds autoplay animation or video
 * 24fps maximum
 * no looping
