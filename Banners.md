@@ -57,6 +57,7 @@
 * only one html file called index.html
 * html file is valid HTML5 with <!DOCTYPE html> declaration, html and body tags
 * only supported file types eg. html, jpg, png, gif, woff, mp4
+* no more than 10 files
 * no external referenced files apart from enabler.js or platform specific tracking script
 * ad size in html metadata matches format eg. `<meta name="ad.size" content="width=300,height=250">`
 * call to action matches interaction
