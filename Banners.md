@@ -42,8 +42,8 @@
 ### LCD (Lowest Common Denominator) Specification
 
 * 40Kb initial load
-* 100Kb total load with optional 3Mb maximum video
-* 40Kb backup image (gif or jpg)
+* 100Kb total load for standard, 1.2Mb total load for rich
+* 40Kb backup image called backup.jpg
 * maximum 15 seconds autoplay animation or video
 * 24fps maximum
 * no looping
@@ -54,7 +54,7 @@
 * no missing files with 404 warnings
 * no folders ie. flat file structure
 * ad starts on visibility only and after page load
-* only one html file with name index.html
+* only one html file called index.html
 * html file is valid HTML5 with <!DOCTYPE html> declaration, html and body tags
 * only supported file types eg. html, jpg, png, gif, woff, mp4
 * no external referenced files apart from enabler.js or platform specific tracking script
