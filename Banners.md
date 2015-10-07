@@ -42,7 +42,7 @@
 ### LCD (Lowest Common Denominator) Specification
 
 * 40Kb initial load
-* 100Kb total load for standard, 1.2Mb total load for rich
+* 100Kb total load for standard, 200Kb total load for standard tablet interstitials, 1.2Mb total load for rich
 * 40Kb static backup image called backup.jpg
 * maximum 15 seconds autoplay animation or video
 * 24fps maximum
